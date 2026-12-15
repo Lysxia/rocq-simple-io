@@ -2,7 +2,7 @@
  (name SimpleIO)
  (package rocq-simple-io)
  (plugins rocq-simple-io.plugin)
- (theories ExtLib Stdlib))
+ (theories micromega_plugin Stdlib ExtLib))  ; we need micromega_plugin because dune doesn't handle transitive dependencies
 
 (rule
   (alias compat)

@@ -2,7 +2,7 @@
  (prelude main)
  (extracted_modules Datatypes Nat String0 ExtrOcamlIntConv IO_Monad IO_RawChar IO_Stdlib IO_Bytes IO_String IO_UnsafeNat
                     main)
- (theories SimpleIO Stdlib ExtLib))
+ (theories SimpleIO Stdlib ExtLib micromega_plugin))  ; we need micromega_plugin because dune doesn't handle transitive dependencies
 
 (test
  (name main)
